@@ -1,0 +1,6 @@
+ls -la /opt/featherweight
+find /opt/featherweight -name '*YahooFinanceSensor*'
+find /opt/featherweight -name '*RedditSensor*'
+find /opt/featherweight -name '*Eliza*'
+find /opt /home -name '*JetSet*' -o -name '*FactoryWatch*' -o -name '*AdSpend*' -o -name '*PatentScanner*' -o -name '*ListingHunter*' -o -name '*BridgeSpy*' -o -name '*GovernanceSniper*' -o -name '*KimchiRadar*' -o -name '*Mempool*' -o -name '*PegDefender*' -o -name '*MEVShadow*' -o -name '*ExchangeDrain*' -o -name '*CodeReader*' -o -name '*FundingHunter*' -o -name '*LiquidityVoid*' -o -name '*Sequencer*' -o -name '*FlashGod*' -o -name '*BasisHunter*' -o -name '*OTCFlow*' -o -name '*DepthVision*' 2>/dev/null
+exit
